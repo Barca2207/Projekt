@@ -1,5 +1,4 @@
-# python -m streamlit run Somelier_1.py (spustit takto)
-import streamlit as st # musi se nainstalovat
+import streamlit as st
 import pandas as pd
 
 st.set_page_config(page_title="Sommelier App", page_icon="🍺", layout="wide")
