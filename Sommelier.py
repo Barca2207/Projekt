@@ -29,7 +29,7 @@ st.markdown("""
 
 # hlavicka
 st.title("🍺 Sommelier App")
-st.write("Virtuální pivní someliér")
+st.write("Virtuální pivní sommelier")
 
 
 # Nacteni dat - cele tabulky, raman_vzdalenosti, its_vzdalenosti
