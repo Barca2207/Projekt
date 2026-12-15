@@ -1,5 +1,6 @@
 # Decoding Beer: Integrating Mycobiome and Raman Spectroscopy for Food Technology Applications
 
+## Sommelier
 Virtuální pivní sommelier využívá knihovnu stremlit v pythonu. 
 Vstupními daty jsou vzdáleností matice a tabulka Database_BeerBank_BeerDeCoded.xlsx
 
